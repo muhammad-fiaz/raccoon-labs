@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Raccoon Labs - AI for Everyone | Cutting-Edge AI Research & Development</title>
+    <meta name="description" content="Raccoon Labs (Raccoon AI) builds efficient, accessible AI tools for any device. Lightweight AI models, open frameworks, and innovative research for developers worldwide.">
+    <meta name="keywords" content="AI, artificial intelligence, machine learning, lightweight models, edge computing, open source AI, Raccoon Labs, Raccoon AI">
+    <meta name="author" content="Muhammad Fiaz">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://raccoon-labs.github.io/">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://raccoon-labs.github.io/">
+    <meta property="og:title" content="Raccoon Labs - AI for Everyone">
+    <meta property="og:description" content="Cutting-edge AI research and development for efficient, accessible AI tools that run on any device.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200&h=630&fit=crop">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://raccoon-labs.github.io/">
+    <meta property="twitter:title" content="Raccoon Labs - AI for Everyone">
+    <meta property="twitter:description" content="Cutting-edge AI research and development for efficient, accessible AI tools that run on any device.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=1200&h=630&fit=crop">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/common.css">
+    
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Raccoon Labs",
+        "alternateName": "Raccoon AI",
+        "url": "https://raccoon-labs.github.io/",
+        "logo": "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=200&h=200&fit=crop",
+        "description": "Cutting-edge AI research and development organization building efficient, accessible AI tools for any device.",
+        "founder": {
+            "@type": "Person",
+            "name": "Muhammad Fiaz",
+            "email": "contact@muhammadfiaz.com",
+            "sameAs": [
+                "https://github.com/Raccoon-Labs"
+            ]
+        },
+        "sameAs": [
+            "https://github.com/Raccoon-Labs",
+            "https://huggingface.co/RaccoonAi"
+        ],
+        "contactPoint": {
+            "@type": "ContactPoint",
+            "email": "contact@muhammadfiaz.com",
+            "contactType": "customer service"
+        }
+    }
+    </script>
+</head>
+<body class="bg-gray-100">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-lg fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Brand (left) -->
+                <div class="flex-shrink-0">
+                    <span class="text-xl font-bold text-gray-900">Raccoon Labs <span class="text-2xl">🦝</span></span>
+                </div>
+
+                <!-- Centered Menu Items -->
+                <div class="hidden md:flex md:items-center md:space-x-8 absolute left-1/2 transform -translate-x-1/2">
+                    <a href="index.html" class="text-gray-900 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Home</a>
+                    <a href="models.html" class="text-gray-900 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Models</a>
+                    <a href="features.html" class="text-gray-900 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Features</a>
+                    <div class="relative group">
+                        <button class="text-gray-900 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium">Company</button>
+                        <div class="absolute left-0 mt-2 w-48 bg-white rounded-md shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition duration-300 z-50">
+                            <a href="about.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">About</a>
+                            <a href="research.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Research</a>
+                            <a href="contact.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Contact</a>
+                            <a href="terms.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Terms of Service</a>
+                            <a href="privacy.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Privacy Policy</a>
+                            <a href="cookies.html" class="block px-4 py-2 text-sm text-gray-700 hover:bg-gray-100">Cookie Policy</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mobile menu button (right) -->
+                <div class="md:hidden">
+                    <button class="bg-gray-200 inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-indigo-500" aria-expanded="false">
+                        <span class="sr-only">Open main menu</span>
+                        <svg class="block h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="md:hidden hidden" id="mobile-menu">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="index.html" class="text-gray-900 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="models.html" class="text-gray-900 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium">Models</a>
+                <a href="features.html" class="text-gray-900 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium">Features</a>
+                <div class="relative">
+                    <button class="text-gray-900 hover:text-blue-600 block px-3 py-2 rounded-md text-base font-medium w-full text-left">Company</button>
+                    <div class="mt-2 space-y-1">
+                        <a href="about.html" class="block px-6 py-2 text-sm text-gray-700 hover:bg-gray-100">About</a>
+                        <a href="research.html" class="block px-6 py-2 text-sm text-gray-700 hover:bg-gray-100">Research</a>
+                        <a href="contact.html" class="block px-6 py-2 text-sm text-gray-700 hover:bg-gray-100">Contact</a>
+                        <a href="terms.html" class="block px-6 py-2 text-sm text-gray-700 hover:bg-gray-100">Terms of Service</a>
+                        <a href="privacy.html" class="block px-6 py-2 text-sm text-gray-700 hover:bg-gray-100">Privacy Policy</a>
+                        <a href="cookies.html" class="block px-6 py-2 text-sm text-gray-700 hover:bg-gray-100">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="pt-16 bg-gradient-to-br from-blue-600 via-purple-600 to-indigo-800 text-white min-h-screen flex items-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1920&h=1080&fit=crop'); opacity: 0.1;"></div>
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
+            <div class="text-center">
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 animate-fade-in">Raccoon Labs</h1>
+                <p class="text-xl md:text-2xl mb-8 text-blue-100">Cutting-edge AI research and development for everyone <i data-lucide="brain" class="w-8 h-8 inline"></i></p>
+                <p class="text-lg mb-8 text-blue-200">Building efficient, accessible, and high-performance AI tools that run seamlessly on any device.</p>
+                <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300 shadow-lg">Get Started Free</a>
+                    <a href="models.html" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition duration-300">Explore Models</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl md:text-5xl font-bold text-gray-900 mb-6">Our Mission</h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">To make AI efficient, accessible, and trustworthy on any device without compromising performance or accuracy.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="bg-blue-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">🚀</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Efficiency</h3>
+                    <p class="text-gray-600">Delivering powerful AI with minimal resource consumption.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-green-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">🌍</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Accessibility</h3>
+                    <p class="text-gray-600">Removing barriers to AI adoption for everyone.</p>
+                </div>
+                <div class="text-center">
+                    <div class="bg-purple-100 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                        <span class="text-3xl">🔬</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Innovation</h3>
+                    <p class="text-gray-600">Pushing the boundaries of AI research and development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">What We Build</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 feature-card">
+                    <div class="bg-blue-500 rounded-full w-12 h-12 flex items-center justify-center mb-6">
+                        <span class="text-white text-2xl">🧠</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Lightweight AI Models</h3>
+                    <p class="text-gray-600 mb-6">Efficient models that run smoothly on edge devices and low-power hardware, delivering high performance without heavy computational requirements.</p>
+                    <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?w=400&h=250&fit=crop" alt="AI Model" class="rounded-lg">
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 feature-card">
+                    <div class="bg-green-500 rounded-full w-12 h-12 flex items-center justify-center mb-6">
+                        <span class="text-white text-2xl">🔧</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Open Frameworks</h3>
+                    <p class="text-gray-600 mb-6">Comprehensive tools and frameworks that enable developers to build AI solutions quickly and effectively, fostering innovation and collaboration.</p>
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=400&h=250&fit=crop" alt="Open Frameworks" class="rounded-lg">
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition duration-300 feature-card">
+                    <div class="bg-purple-500 rounded-full w-12 h-12 flex items-center justify-center mb-6">
+                        <span class="text-white text-2xl">🔬</span>
+                    </div>
+                    <h3 class="text-2xl font-semibold mb-4">Research & Innovation</h3>
+                    <p class="text-gray-600 mb-6">Cutting-edge research focused on bridging the gap between AI potential and practical usability, ensuring real-world applications.</p>
+                    <img src="https://images.unsplash.com/photo-1555255707-c07966088b7b?w=400&h=250&fit=crop" alt="Research" class="rounded-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bento Grid Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">Why Choose Raccoon Labs?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-gradient-to-br from-blue-500 to-blue-600 text-white p-6 rounded-xl col-span-2 row-span-2">
+                    <h3 class="text-2xl font-bold mb-4">Performance</h3>
+                    <p class="text-blue-100">Our AI models deliver exceptional performance while maintaining efficiency.</p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl">
+                    <h3 class="text-xl font-semibold mb-2">Scalability</h3>
+                    <p class="text-gray-600">Scale your AI applications effortlessly with our robust infrastructure.</p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl">
+                    <h3 class="text-xl font-semibold mb-2">Security</h3>
+                    <p class="text-gray-600">Enterprise-grade security to protect your data and models.</p>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-xl col-span-2">
+                    <h3 class="text-xl font-semibold mb-2">Community</h3>
+                    <p class="text-gray-600">Join a vibrant community of AI enthusiasts and developers.</p>
+                </div>
+                <div class="bg-gradient-to-br from-green-500 to-green-600 text-white p-6 rounded-xl col-span-2 row-span-2">
+                    <h3 class="text-2xl font-bold mb-4">Innovation</h3>
+                    <p class="text-green-100">Stay ahead with our latest AI research and breakthroughs.</p>
+                </div>
+                <div class="bg-gradient-to-br from-purple-500 to-purple-600 text-white p-6 rounded-xl col-span-2 row-span-2">
+                    <h3 class="text-2xl font-bold mb-4">Open Source</h3>
+                    <p class="text-purple-100">All our models and tools are open source, fostering collaboration and community-driven innovation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="py-20 bg-gray-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">Our Technology Stack</h2>
+            <div class="relative overflow-hidden">
+                <div class="flex animate-carousel">
+                    <div class="flex-shrink-0 w-full md:w-1/3 px-4">
+                        <div class="bg-gray-800 p-8 rounded-xl">
+                            <h3 class="text-2xl font-semibold mb-4">Machine Learning</h3>
+                            <p class="text-gray-300">Advanced ML algorithms optimized for edge computing.</p>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-full md:w-1/3 px-4">
+                        <div class="bg-gray-800 p-8 rounded-xl">
+                            <h3 class="text-2xl font-semibold mb-4">Deep Learning</h3>
+                            <p class="text-gray-300">Neural networks designed for efficiency and accuracy.</p>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-full md:w-1/3 px-4">
+                        <div class="bg-gray-800 p-8 rounded-xl">
+                            <h3 class="text-2xl font-semibold mb-4">Computer Vision</h3>
+                            <p class="text-gray-300">Powerful vision models for real-time processing.</p>
+                        </div>
+                    </div>
+                    <div class="flex-shrink-0 w-full md:w-1/3 px-4">
+                        <div class="bg-gray-800 p-8 rounded-xl">
+                            <h3 class="text-2xl font-semibold mb-4">Natural Language Processing</h3>
+                            <p class="text-gray-300">Advanced NLP for understanding and generating human language.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">What Our Users Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=64&h=64&fit=crop&crop=face" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">John Doe</h4>
+                            <p class="text-gray-600">AI Developer</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Raccoon Labs has revolutionized how we deploy AI on our devices. The efficiency is unmatched, and the performance is incredible."</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=64&h=64&fit=crop&crop=face" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Jane Smith</h4>
+                            <p class="text-gray-600">Research Scientist</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Their tools make AI accessible to everyone, regardless of resources. It's a game-changer for the industry."</p>
+                </div>
+                <div class="bg-gray-50 p-8 rounded-xl shadow-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=64&h=64&fit=crop&crop=face" alt="User" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-semibold">Bob Johnson</h4>
+                            <p class="text-gray-600">Entrepreneur</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 italic">"Innovative and trustworthy AI development. Raccoon Labs is leading the way in ethical AI."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">Frequently Asked Questions</h2>
+            <div class="space-y-4">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-8 focus:outline-none focus:ring-2 focus:ring-blue-500" data-target="faq-1">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-semibold">What is Raccoon Labs?</h3>
+                            <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-200"></i>
+                        </div>
+                    </button>
+                    <div id="faq-1" class="faq-content px-8 pb-8 hidden">
+                        <p class="text-gray-600">Raccoon Labs, also known as Raccoon AI, is a cutting-edge AI research and development organization dedicated to building efficient, accessible, and high-performance AI tools that run seamlessly even on low-resource devices.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-8 focus:outline-none focus:ring-2 focus:ring-blue-500" data-target="faq-2">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-semibold">What makes Raccoon Labs different?</h3>
+                            <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-200"></i>
+                        </div>
+                    </button>
+                    <div id="faq-2" class="faq-content px-8 pb-8 hidden">
+                        <p class="text-gray-600">We focus on making AI for everyone, regardless of location, device, or expertise. Our mission is to empower developers, researchers, and end-users worldwide with technology that breaks barriers, unlocks creativity, and drives innovation.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-8 focus:outline-none focus:ring-2 focus:ring-blue-500" data-target="faq-3">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-semibold">Are your AI models available now?</h3>
+                            <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-200"></i>
+                        </div>
+                    </button>
+                    <div id="faq-3" class="faq-content px-8 pb-8 hidden">
+                        <p class="text-gray-600">We are currently in the R&D phase and plan to release our Raccoon model series, including lightweight SLMs (Small Language Models). Stay tuned for upcoming releases and open-source contributions.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-8 focus:outline-none focus:ring-2 focus:ring-blue-500" data-target="faq-4">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-semibold">How can I get involved?</h3>
+                            <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-200"></i>
+                        </div>
+                    </button>
+                    <div id="faq-4" class="faq-content px-8 pb-8 hidden">
+                        <p class="text-gray-600">We're just getting started and excited to grow. Whether you're a developer, researcher, or AI enthusiast, there are many ways to connect, contribute, and build with us. Follow us on GitHub and join our community.</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-8 focus:outline-none focus:ring-2 focus:ring-blue-500" data-target="faq-5">
+                        <div class="flex justify-between items-center">
+                            <h3 class="text-xl font-semibold">What are your core values?</h3>
+                            <i data-lucide="chevron-down" class="w-6 h-6 transform transition-transform duration-200"></i>
+                        </div>
+                    </button>
+                    <div id="faq-5" class="faq-content px-8 pb-8 hidden">
+                        <p class="text-gray-600">Our values include Accessibility (removing barriers to AI adoption), Efficiency (delivering powerful AI with minimal resource consumption), Community (building an open, collaborative ecosystem), and Integrity (committing to ethical and responsible AI development).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-600 to-purple-600 text-white">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-6">Ready to Build the Future of AI?</h2>
+            <p class="text-xl mb-8 text-blue-100">Join Raccoon Labs and be part of the AI revolution.</p>
+            <div class="flex flex-col sm:flex-row justify-center space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="#" class="bg-white text-blue-600 px-8 py-3 rounded-full font-semibold hover:bg-gray-100 transition duration-300">Get Started Today</a>
+                <a href="contact.html" class="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white hover:text-blue-600 transition duration-300">Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="col-span-1 md:col-span-2 lg:col-span-1">
+                    <div class="flex items-center mb-4">
+                        <i data-lucide="rat" class="w-8 h-8 mr-2 text-white"></i>
+                        <span class="text-xl font-bold">Raccoon Labs</span>
+                    </div>
+                    <p class="text-gray-400 mb-4">Building AI for everyone, everywhere. <i data-lucide="brain" class="w-5 h-5 inline"></i></p>
+                    <div class="flex space-x-4">
+                        <a href="https://github.com/Raccoon-Labs" class="text-gray-400 hover:text-white transition duration-300">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                        <a href="https://huggingface.co/RaccoonAi" class="text-gray-400 hover:text-white transition duration-300">
+                            <i data-lucide="users" class="w-6 h-6"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Product</h3>
+                    <ul class="space-y-2">
+                        <li><a href="models.html" class="text-gray-400 hover:text-white transition duration-300">Models</a></li>
+                        <li><a href="features.html" class="text-gray-400 hover:text-white transition duration-300">Features</a></li>
+                        <li><a href="documentation.html" class="text-gray-400 hover:text-white transition duration-300">Documentation</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Company</h3>
+                    <ul class="space-y-2">
+                        <li><a href="about.html" class="text-gray-400 hover:text-white transition duration-300">About</a></li>
+                        <li><a href="research.html" class="text-gray-400 hover:text-white transition duration-300">Research</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-4">Support</h3>
+                    <ul class="space-y-2">
+                        <li><a href="contact.html" class="text-gray-400 hover:text-white transition duration-300">Contact</a></li>
+                        <li><a href="faq.html" class="text-gray-400 hover:text-white transition duration-300">FAQ</a></li>
+                        <li><a href="support.html" class="text-gray-400 hover:text-white transition duration-300">Help Center</a></li>
+                        <li><a href="community.html" class="text-gray-400 hover:text-white transition duration-300">Community</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-12 pt-8 border-t border-gray-800">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 text-sm">&copy; 2025 Raccoon Labs / Raccoon AI. All rights reserved.</p>
+                    <div class="flex space-x-6 mt-4 md:mt-0">
+                        <a href="privacy.html" class="text-gray-400 hover:text-white text-sm transition duration-300">Privacy Policy</a>
+                        <a href="terms.html" class="text-gray-400 hover:text-white text-sm transition duration-300">Terms of Service</a>
+                        <a href="cookies.html" class="text-gray-400 hover:text-white text-sm transition duration-300">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/common.js"></script>
+    <script>
+        // Page-specific animations for index.html
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Hero fade in
+        gsap.from(".animate-fade-in", {
+            opacity: 0,
+            y: 50,
+            duration: 1.5,
+            ease: "power2.out"
+        });
+
+        // Feature cards animation
+        gsap.from(".feature-card", {
+            scrollTrigger: {
+                trigger: ".feature-card",
+                start: "top 80%",
+                end: "bottom 20%",
+                toggleActions: "play none none reverse"
+            },
+            y: 50,
+            opacity: 0,
+            duration: 0.8,
+            stagger: 0.2,
+            ease: "power2.out"
+        });
+
+        // Bento grid animation
+        gsap.from("[class*='col-span']", {
+            scrollTrigger: {
+                trigger: "[class*='col-span']",
+                start: "top 80%",
+                toggleActions: "play none none reverse"
+            },
+            scale: 0.8,
+            opacity: 0,
+            duration: 0.6,
+            stagger: 0.1,
+            ease: "back.out(1.7)"
+        });
+
+        // Testimonials animation
+        gsap.from(".bg-gray-50.p-8", {
+            scrollTrigger: {
+                trigger: ".bg-gray-50.p-8",
+                start: "top 80%",
+                toggleActions: "play none none reverse"
+            },
+            y: 30,
+            opacity: 0,
+            duration: 0.8,
+            stagger: 0.2,
+            ease: "power2.out"
+        });
+
+        // FAQ animation
+        gsap.from(".bg-white.p-8.rounded-xl", {
+            scrollTrigger: {
+                trigger: ".bg-white.p-8.rounded-xl",
+                start: "top 80%",
+                toggleActions: "play none none reverse"
+            },
+            x: -50,
+            opacity: 0,
+            duration: 0.8,
+            stagger: 0.1,
+            ease: "power2.out"
+        });
+
+        // Anime.js for additional animations
+        anime({
+            targets: '.bg-gradient-to-br.from-blue-500',
+            translateY: [-20, 0],
+            opacity: [0, 1],
+            duration: 1000,
+            easing: 'easeOutExpo'
+        });
+
+        // Carousel animation
+        const carousel = document.querySelector('.animate-carousel');
+        if (carousel) {
+            anime({
+                targets: carousel,
+                translateX: ['0%', '-25%'],
+                duration: 20000,
+                easing: 'linear',
+                loop: true
+            });
+        }
+    </script>
+</body>
+</html></content>
