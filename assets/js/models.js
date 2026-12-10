@@ -55,4 +55,3 @@ if (typeof module !== 'undefined' && module.exports) {
         searchModels,
         areModelsAvailable
     };
-}
